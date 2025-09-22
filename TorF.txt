@@ -1,0 +1,12 @@
+void main()
+{
+  bool rain = false;
+  
+  if(rain)
+  {
+    print("take umbrella");
+  }
+  else{
+    print("Enjoy Light");
+  }
+}
